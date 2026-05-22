@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "opensky.state_vector.v1",
+  "title": "OpenSky state vector",
+  "type": "object",
+  "required": ["icao24", "last_contact"],
+  "properties": {
+    "icao24": { "type": "string", "pattern": "^[0-9a-fA-F]+$", "minLength": 6, "maxLength": 6 },
+    "callsign": { "type": ["string", "null"] },
+    "origin_country": { "type": ["string", "null"] },
+    "time_position": { "type": ["integer", "null"] },
+    "last_contact": { "type": "integer" },
+    "longitude": { "type": ["number", "null"] },
+    "latitude": { "type": ["number", "null"] },
+    "baro_altitude": { "type": ["number", "null"] },
+    "on_ground": { "type": ["boolean", "null"] },
+    "velocity": { "type": ["number", "null"] },
+    "true_track": { "type": ["number", "null"] },
+    "vertical_rate": { "type": ["number", "null"] },
+    "sensors": { "type": ["array", "null"], "items": { "type": "integer" } },
+    "geo_altitude": { "type": ["number", "null"] },
+    "squawk": { "type": ["string", "null"] },
+    "spi": { "type": ["boolean", "null"] },
+    "position_source": { "type": ["integer", "null"] },
+    "category": { "type": ["integer", "null"] }
+  },
+  "additionalProperties": true
+}

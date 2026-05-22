@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "opensky.ingestion.batch.v1",
+  "title": "OpenSky ingestion batch (bronze)",
+  "type": "object",
+  "required": ["source", "endpoint", "fetched_at", "api_time", "state_count", "states"],
+  "properties": {
+    "source": { "type": "string", "const": "opensky" },
+    "endpoint": { "type": "string", "const": "states/all" },
+    "fetched_at": { "type": "string", "format": "date-time" },
+    "api_time": { "type": "integer", "minimum": 0 },
+    "state_count": { "type": "integer", "minimum": 0 },
+    "states": {
+      "type": "array",
+      "items": { "type": "object" }
+    }
+  },
+  "additionalProperties": false
+}

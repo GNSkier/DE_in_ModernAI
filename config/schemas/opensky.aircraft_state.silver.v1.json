@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "opensky.aircraft_state.silver.v1",
+  "title": "Silver aircraft state",
+  "type": "object",
+  "required": [
+    "icao24",
+    "api_time",
+    "last_contact",
+    "run_id",
+    "transformed_at",
+    "layer"
+  ],
+  "properties": {
+    "icao24": { "type": "string" },
+    "api_time": { "type": "integer" },
+    "last_contact": { "type": "integer" },
+    "callsign": { "type": ["string", "null"] },
+    "origin_country": { "type": ["string", "null"] },
+    "latitude": { "type": ["number", "null"] },
+    "longitude": { "type": ["number", "null"] },
+    "baro_altitude_m": { "type": ["number", "null"] },
+    "geo_altitude_m": { "type": ["number", "null"] },
+    "baro_altitude_ft": { "type": ["number", "null"] },
+    "velocity_mps": { "type": ["number", "null"] },
+    "velocity_knots": { "type": ["number", "null"] },
+    "true_track_deg": { "type": ["number", "null"] },
+    "vertical_rate_mps": { "type": ["number", "null"] },
+    "on_ground": { "type": "boolean" },
+    "squawk": { "type": ["string", "null"] },
+    "position_source": { "type": ["integer", "null"] },
+    "category": { "type": ["integer", "null"] },
+    "run_id": { "type": "string" },
+    "transformed_at": { "type": "string", "format": "date-time" },
+    "layer": { "type": "string", "const": "silver" }
+  },
+  "additionalProperties": false
+}

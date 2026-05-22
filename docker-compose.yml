@@ -1,0 +1,3 @@
+# Convenience entrypoint — run all commands from the repo root.
+include:
+  - path: deploy/docker/docker-compose.yml
